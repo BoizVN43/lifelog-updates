@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="LifeLog Updates — Official Android OTA &amp; Smart Delta Release Channel">
+  <defs>
+    <linearGradient id="ll-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09101D"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <radialGradient id="ll-glow-a" cx="0.16" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ll-glow-b" cx="0.86" cy="0.80" r="0.55">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ll-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#ll-bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#ll-grid)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#ll-glow-a)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#ll-glow-b)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Left OTA icon -->
+  <g transform="translate(64, 72)">
+    <rect x="0" y="0" width="96" height="96" rx="22" fill="#1E293B" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M48 24 L48 62 M34 49 L48 64 L62 49" fill="none" stroke="#34D399" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28 72 L68 72" fill="none" stroke="#F59E0B" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="184" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">LifeLog Updates</text>
+  <text x="184" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#CBD5E1">Official Android OTA &amp; Smart Delta Release Channel (Phone &amp; Box)</text>
+
+  <!-- Stat Pills -->
+  <g transform="translate(64, 212)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
+    <rect x="0" y="0" width="194" height="44" rx="10" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.6"/>
+    <text x="97" y="27" text-anchor="middle" fill="#6EE7B7">LifeLog v5.36.0</text>
+
+    <rect x="210" y="0" width="222" height="44" rx="10" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-opacity="0.55"/>
+    <text x="321" y="27" text-anchor="middle" fill="#FCD34D">LifeLog Box v1.4.1</text>
+
+    <rect x="448" y="0" width="244" height="44" rx="10" fill="#1E293B" stroke="#475569"/>
+    <text x="570" y="27" text-anchor="middle" fill="#E2E8F0">Delta OTA (.lldelta)</text>
+
+    <rect x="708" y="0" width="210" height="44" rx="10" fill="#1E293B" stroke="#475569"/>
+    <text x="813" y="27" text-anchor="middle" fill="#E2E8F0">SHA-256 Verified</text>
+
+    <rect x="934" y="0" width="150" height="44" rx="10" fill="#1E293B" stroke="#475569"/>
+    <text x="1009" y="27" text-anchor="middle" fill="#E2E8F0">R8 Optimized</text>
+  </g>
+
+  <!-- Right metadata box -->
+  <g transform="translate(940, 68)" opacity="0.92">
+    <rect x="0" y="0" width="196" height="104" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#34D399" letter-spacing="1.2">RELEASE CHANNELS</text>
+    <text x="20" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#E2E8F0">Phone: v5.36.0-b87</text>
+    <text x="20" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#FCD34D">Box: box-latest (b7)</text>
+  </g>
+</svg>
