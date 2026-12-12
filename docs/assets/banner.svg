@@ -38,7 +38,7 @@
   <!-- Pills -->
   <g transform="translate(64, 218)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
     <rect x="0" y="0" width="142" height="44" rx="10" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-opacity="0.7"/>
-    <text x="71" y="27" text-anchor="middle" fill="#6EE7B7">v6.2.0</text>
+    <text x="71" y="27" text-anchor="middle" fill="#6EE7B7">v6.2.1</text>
 
     <rect x="158" y="0" width="196" height="44" rx="10" fill="#133A31" stroke="#2D6A5B"/>
     <text x="256" y="27" text-anchor="middle" fill="#E2E8F0">Android (.apk)</text>
@@ -54,7 +54,7 @@
   <g transform="translate(916, 68)" opacity="0.95">
     <rect x="0" y="0" width="220" height="104" rx="14" fill="#091D18" stroke="#1E4D42" stroke-width="1.2"/>
     <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#34D399" letter-spacing="1.1">PHIÊN BẢN CHÍNH THỨC</text>
-    <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F1F5F9">Điện thoại: v6.2.0</text>
+    <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F1F5F9">Điện thoại: v6.2.1</text>
     <text x="20" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#A7F3D0">Android Box: v1.4.4</text>
   </g>
 </svg>
