@@ -6,19 +6,17 @@ Copyright (c) 2026 BoizVN43. All rights reserved.
 TIẾNG VIỆT — GIẤY PHÉP PHÂN PHỐI ĐỘC QUYỀN
 ================================================================================
 
-Tất cả các tệp cài đặt APK, bản vá cập nhật Delta (.lldelta), metadata phát hành
-và tài liệu trong kho lưu trữ lifelog-updates ("Sản phẩm") thuộc quyền sở hữu
-độc quyền của BoizVN43 ("Tác giả").
+Tất cả các tệp cài đặt (.apk, .ipa), hình ảnh và tài liệu trong kho lưu trữ
+lifelog-updates ("Sản phẩm") thuộc quyền sở hữu độc quyền của BoizVN43 ("Tác giả").
 
 1. Quyền sử dụng cá nhân:
    Bạn chỉ được phép tải xuống và cài đặt các bản phát hành chính thức của
    LifeLog và LifeLog Box cho mục đích sử dụng cá nhân trên thiết bị của mình.
 
 2. Các hành vi bị nghiêm cấm (trừ khi có văn bản chấp thuận trước của Tác giả):
-   - Dịch ngược (decompile / reverse engineer), giải mã, chỉnh sửa nội dung APK
-     hoặc đóng gói lại tệp cài đặt.
-   - Sao chép lưu trữ lại (mirror), tái phân phối công khai hoặc phân phối lại
-     các tệp APK / Delta dưới bất kỳ hình thức nào.
+   - Dịch ngược, giải mã, chỉnh sửa nội dung hoặc đóng gói lại tệp cài đặt.
+   - Sao chép lưu trữ lại (mirror), tải lên lại hoặc phân phối lại các tệp
+     cài đặt dưới bất kỳ hình thức nào.
    - Bán, cho thuê, cấp phép lại hoặc sử dụng Sản phẩm cho mục đích thương mại.
 
 3. Miễn trừ bảo hành & trách nhiệm:
@@ -30,9 +28,9 @@ và tài liệu trong kho lưu trữ lifelog-updates ("Sản phẩm") thuộc qu
 ENGLISH — PROPRIETARY DISTRIBUTION LICENSE
 ================================================================================
 
-All APK packages, Delta update patches (.lldelta), release metadata, and
-documentation distributed through lifelog-updates ("Materials") are the
-exclusive proprietary property of BoizVN43 ("Owner").
+All installer packages (.apk, .ipa), graphics, and documentation distributed
+through lifelog-updates ("Materials") are the exclusive proprietary property of
+BoizVN43 ("Owner").
 
 1. Permitted Personal Use:
    You are granted a limited, non-exclusive, non-transferable, revocable right
@@ -41,8 +39,7 @@ exclusive proprietary property of BoizVN43 ("Owner").
 
 2. Restrictions:
    Without prior written permission from the Owner, you may NOT:
-   - Decompile, disassemble, reverse engineer, modify, or repackage any APK or
-     delta update binary.
+   - Decompile, disassemble, reverse engineer, modify, or repackage any binary.
    - Mirror, republish, redistribute, sublicense, sell, or otherwise transfer
      the Materials to any third party.
    - Use the Materials for any commercial purpose.

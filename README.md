@@ -1,128 +1,136 @@
 <div align="center">
-  <img src="docs/assets/banner.svg" alt="LifeLog Updates Banner" width="100%" />
+  <img src="docs/assets/banner.svg" alt="LifeLog" width="100%" />
 </div>
 
 <p align="center">
-  <a href="https://github.com/BoizVN43/lifelog-updates/releases">
-    <img src="https://img.shields.io/badge/LifeLog-v5.36.0%20(b87)-10B981?style=flat-square" alt="LifeLog v5.36.0" />
+  <a href="https://github.com/BoizVN43/lifelog-updates/releases/latest">
+    <img src="https://img.shields.io/badge/LifeLog-v6.1.0-10B981?style=flat-square" alt="LifeLog v6.1.0" />
   </a>
-  <a href="https://github.com/BoizVN43/lifelog-updates/releases/tag/box-latest">
-    <img src="https://img.shields.io/badge/LifeLog%20Box-v1.4.1%20(b7)-F59E0B?style=flat-square" alt="LifeLog Box v1.4.1" />
+  <a href="https://github.com/BoizVN43/lifelog-updates/releases/latest">
+    <img src="https://img.shields.io/badge/Android-APK-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android APK" />
   </a>
-  <a href="https://github.com/BoizVN43/lifelog-updates/releases">
-    <img src="https://img.shields.io/badge/Platform-Android%20OTA-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android OTA" />
+  <a href="https://github.com/BoizVN43/lifelog-updates/releases/latest">
+    <img src="https://img.shields.io/badge/iPhone-IPA%20(iOS%2017%2B)-0F172A?style=flat-square&logo=apple&logoColor=white" alt="iPhone IPA" />
   </a>
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/License-Proprietary-DC2626?style=flat-square" alt="Proprietary License" />
+    <img src="https://img.shields.io/badge/B%E1%BA%A3n%20quy%E1%BB%81n-%C4%90%E1%BB%99c%20quy%E1%BB%81n-DC2626?style=flat-square" alt="Bản quyền độc quyền" />
   </a>
 </p>
 
 <p align="center">
-  <strong>LifeLog v5.36.0 · LifeLog Box v1.4.1 · Smart Delta OTA (.lldelta) · SHA-256 Verified · R8 Optimized</strong>
-</p>
-
-<p align="center">
-  <a href="#tieng-viet">Tiếng Việt</a> · <a href="#english">English</a> · <a href="https://github.com/BoizVN43/lifelog-updates/releases">Releases</a> · <a href="CONTRIBUTING.md">Contributing</a> · <a href="SECURITY.md">Security</a> · <a href="LICENSE">License</a>
+  <a href="#tai-ve">Tải xuống</a> ·
+  <a href="#cai-dat-android">Cài đặt Android</a> ·
+  <a href="#cai-dat-iphone">Cài đặt iPhone</a> ·
+  <a href="#shortcuts-iphone">Tự động trên iPhone</a> ·
+  <a href="#faq">Hỏi đáp</a> ·
+  <a href="SECURITY.md">An toàn</a>
 </p>
 
 <div align="center">
-  <a href="https://github.com/BoizVN43/lifelog-updates/releases">
-    <img src="docs/assets/install-banner.svg" alt="Download LifeLog and LifeLog Box Official APK Releases" width="760" />
+  <a href="https://github.com/BoizVN43/lifelog-updates/releases/latest">
+    <img src="docs/assets/install-banner.svg" alt="Tải LifeLog cho Android và iPhone" width="760" />
   </a>
 </div>
 
 ---
 
-<a id="tieng-viet"></a>
+## LifeLog là gì?
 
-## Tiếng Việt
+**LifeLog** là ứng dụng cá nhân giúp bạn ghi chép thu chi hằng ngày, quản lý nhiều ví tiền cùng lúc và theo dõi hành trình di chuyển của phương tiện một cách gọn nhẹ, trực quan:
 
-**`lifelog-updates`** là kênh phân phối bản cập nhật OTA (Over-The-Air) và gói cài đặt APK chính thức cho **LifeLog (Điện thoại Android)** và **LifeLog Box (Android Box)**. Mọi bản phát hành đều đi kèm mã kiểm tra toàn vẹn **SHA-256** và hỗ trợ cơ chế **Smart Delta OTA (`.lldelta`)** giúp cập nhật nhanh với dung lượng tải tối thiểu.
-
-### Các kênh phát hành & Tệp cài đặt
-
-| Kênh / Tag | Ứng dụng | Tệp phát hành | Mô tả |
-| :--- | :--- | :--- | :--- |
-| **`v5.x.x-bXX`** (vd: `v5.36.0-b87`) | **LifeLog** (Điện thoại) | `LifeLog-vX.Y.Z.apk`<br>`LifeLog-delta-bXX-to-bYY.lldelta` | Bản APK đầy đủ đã tối ưu **R8 + OCR tải động** và gói vá **Delta OTA** chỉ tải phần thay đổi giữa hai build. |
-| **`box-latest`** (vd: `v1.4.1`, code `7`) | **LifeLog Box** (Android Box) | `LifeLogBox-vX.Y.Z.apk` | Bản APK dành riêng cho Android Box, đồng bộ trạng thái & thống kê phiên bản cùng Developer Studio. |
-
-### Cơ chế OTA & Tối ưu nổi bật
-
-| Tính năng | Vai trò |
-| :--- | :--- |
-| **Smart Delta OTA (`.lldelta`)** | Chỉ tải phần chênh lệch nhị phân (`deltaFromCode` → bản mới), tiết kiệm băng thông di động và thời gian cập nhật. |
-| **Xác thực SHA-256 bắt buộc** | Kiểm tra checksum của APK gốc (`deltaFromSha256`), gói delta (`deltaSha256`) và APK sau khi ghép (`sha256` / `boxSha256`) trước khi cài đặt. |
-| **Thu gọn dung lượng (R8 + OCR động)** | Giảm kích thước tệp cài đặt nhờ R8 shrinking và tải module OCR theo nhu cầu. |
-| **Thống kê thiết bị đa nền tảng** | Theo dõi phiên bản đang chạy trên cả Điện thoại và LifeLog Box trong Developer Studio. |
-
-### Cấu trúc Metadata trong Release Notes
-
-Mỗi bản phát hành trên [**GitHub Releases**](https://github.com/BoizVN43/lifelog-updates/releases) chứa khối metadata để trình cập nhật trong app đối chiếu tự động:
-
-| Trường | Áp dụng | Ý nghĩa |
-| :--- | :--- | :--- |
-| `versionCode` / `sha256` | LifeLog Phone | Mã build và mã băm SHA-256 của file APK đầy đủ |
-| `deltaFromCode` / `deltaFromSha256` | LifeLog Phone | Mã build nền và SHA-256 hợp lệ để áp dụng bản vá `.lldelta` |
-| `deltaSha256` | LifeLog Phone | Mã băm SHA-256 của tệp `.lldelta` |
-| `boxVersionName` / `boxVersionCode` / `boxSha256` | LifeLog Box | Tên phiên bản, mã build và SHA-256 của `LifeLogBox-*.apk` |
-
-### Hướng dẫn cài đặt & Kiểm tra toàn vẹn
-
-1. **Cập nhật tự động trong ứng dụng (Khuyến nghị):** LifeLog và LifeLog Box tự kiểm tra tag mới trên repository này, tải gói phù hợp (Delta hoặc Full APK) và xác thực SHA-256 trước khi mở trình cài đặt.
-2. **Cài đặt thủ công:** Tải tệp `.apk` trực tiếp từ [**Releases**](https://github.com/BoizVN43/lifelog-updates/releases), sau đó đối chiếu mã băm với Release Notes:
-   ```bash
-   shasum -a 256 LifeLog-v5.36.0.apk
-   ```
-3. Chỉ tiến hành cài đặt khi chuỗi SHA-256 khớp **100%** với giá trị công bố trong ghi chú phát hành.
-
-### Tài liệu & Bản quyền
-
-- [Hướng dẫn báo lỗi cập nhật](CONTRIBUTING.md) · [Chính sách bảo mật & Kiểm tra APK](SECURITY.md) · [Giấy phép phân phối độc quyền](LICENSE).
+- **Quản lý nhiều ví & đa ngoại tệ:** Tạo riêng ví Tiền mặt, Ngân hàng, Ví điện tử, Thẻ tín dụng; hỗ trợ **12 loại tiền tệ**, tự cập nhật tỷ giá quy đổi mỗi ngày và cho phép chỉnh tay.
+- **Tách ví chuẩn & chống ghi trùng:** Tự nhận diện đúng nguồn tiền/số đuôi thẻ, tự ghép cặp chuyển tiền giữa các ví nội bộ để không cộng nhầm vào tổng chi hay tổng thu, kèm nút **Khớp số dư** 1 chạm.
+- **Quét hóa đơn & ghi chép nhanh:** Chụp ảnh hóa đơn, bill chuyển khoản hoặc nhập liệu nhanh trên giao diện tối giản.
+- **Theo dõi xe & hành trình:** Ghi lại quãng đường, thời gian bắt đầu – kết thúc, tốc độ và chi phí vận hành cho cả xe máy, ô tô xăng/dầu và xe điện.
+- **Sao lưu & đồng bộ linh hoạt:** Dễ dàng sao lưu dữ liệu qua tài khoản hoặc tệp sao lưu khi đổi máy giữa Android và iPhone.
 
 ---
 
-<a id="english"></a>
+<a id="tai-ve"></a>
 
-## English
+## Tải xuống bản mới nhất
 
-**`lifelog-updates`** is the official OTA (Over-The-Air) update hub and APK release channel for **LifeLog (Android Phone)** and **LifeLog Box (Android Box)**. Every release publishes **SHA-256** verification checksums and supports **Smart Delta OTA (`.lldelta`)** patches to minimize download size.
+Truy cập trang [**Phát hành mới nhất (Releases)**](https://github.com/BoizVN43/lifelog-updates/releases/latest) và chọn đúng tệp cho thiết bị của bạn:
 
-### Release Channels & Artifacts
-
-| Channel / Tag | App | Release Assets | Purpose |
-| :--- | :--- | :--- | :--- |
-| **`v5.x.x-bXX`** (e.g. `v5.36.0-b87`) | **LifeLog** (Phone) | `LifeLog-vX.Y.Z.apk`<br>`LifeLog-delta-bXX-to-bYY.lldelta` | Full **R8 + dynamic OCR** optimized APK and binary **Delta OTA** patch between consecutive builds. |
-| **`box-latest`** (e.g. `v1.4.1`, code `7`) | **LifeLog Box** (Android Box) | `LifeLogBox-vX.Y.Z.apk` | Companion APK for Car/Android Boxes with version telemetry synced to Developer Studio. |
-
-### Key OTA Capabilities
-
-| Capability | Description |
-| :--- | :--- |
-| **Smart Delta OTA (`.lldelta`)** | Downloads only the binary diff (`deltaFromCode` → target build), cutting mobile data usage and update time. |
-| **Strict SHA-256 Verification** | Verifies base APK (`deltaFromSha256`), delta patch (`deltaSha256`), and output APK (`sha256` / `boxSha256`) before installation. |
-| **Reduced Footprint** | Combines R8 code shrinking with on-demand dynamic OCR downloading. |
-| **Unified Phone & Box Telemetry** | Tracks active versions across Phone and Box devices in Developer Studio. |
-
-### Release Metadata Schema
-
-Each entry in [**GitHub Releases**](https://github.com/BoizVN43/lifelog-updates/releases) embeds structured key-value lines parsed by the in-app updater:
-
-| Field | Target | Description |
+| Thiết bị | Tệp tải về | Yêu cầu |
 | :--- | :--- | :--- |
-| `versionCode` / `sha256` | LifeLog Phone | Target Android `versionCode` and full APK SHA-256 digest |
-| `deltaFromCode` / `deltaFromSha256` | LifeLog Phone | Required base `versionCode` and SHA-256 to apply `.lldelta` |
-| `deltaSha256` | LifeLog Phone | SHA-256 digest of the `.lldelta` patch asset |
-| `boxVersionName` / `boxVersionCode` / `boxSha256` | LifeLog Box | Version name, build code, and SHA-256 of `LifeLogBox-*.apk` |
+| **Điện thoại Android** | `LifeLog-v6.1.0.apk` | Android 8.0 trở lên |
+| **iPhone** | `LifeLog-v6.1.0-iOS.ipa` | iOS 17.0 trở lên |
+| **Màn hình Android Box (ô tô)** | `LifeLogBox-v1.4.4.apk` *(tại mục [`box-latest`](https://github.com/BoizVN43/lifelog-updates/releases/tag/box-latest))* | Android Box |
 
-### Installation & Verification
+---
 
-1. **In-App OTA (Recommended):** LifeLog checks this repository automatically, downloads either the `.lldelta` patch or full APK, and verifies SHA-256 before prompting installation.
-2. **Manual Installation:** Download the APK from [**Releases**](https://github.com/BoizVN43/lifelog-updates/releases) and verify its checksum before installing:
-   ```bash
-   shasum -a 256 LifeLog-v5.36.0.apk
-   ```
-3. Only install the package if the computed SHA-256 matches the Release Notes exactly.
+<a id="cai-dat-android"></a>
 
-### Policies & Documentation
+## Hướng dẫn cài đặt cho Android (`.apk`)
 
-- [Contributing & Issue Reporting](CONTRIBUTING.md) · [Security Policy](SECURITY.md) · [Proprietary Distribution License](LICENSE).
+1. Tải tệp **`LifeLog-v6.1.0.apk`** trong trang [**Releases**](https://github.com/BoizVN43/lifelog-updates/releases/latest).
+2. Mở tệp `.apk` vừa tải (trong trình duyệt hoặc ứng dụng **Tệp / Files**).
+3. Nếu thiết bị hỏi quyền, nhấn **Cài đặt** → bật **Cho phép từ nguồn này**.
+4. Chọn **Cài đặt** để hoàn tất.
+   - *Nếu trên máy đã có bản LifeLog cũ, bạn chỉ cần cài đè lên bình thường — toàn bộ dữ liệu vẫn được giữ nguyên.*
+5. Mở ứng dụng LifeLog, hoàn tất 3 bước thiết lập ban đầu và cấp các quyền bạn muốn dùng (Thông báo ngân hàng, Vị trí hành trình...).
+
+---
+
+<a id="cai-dat-iphone"></a>
+
+## Hướng dẫn cài đặt cho iPhone (`.ipa`)
+
+> **Tệp `LifeLog-v6.1.0-iOS.ipa` có dung lượng khoảng 1,3 MB nhưng vẫn đầy đủ 100% tính năng?**
+> Đúng vậy. Trên iPhone, các thành phần giao diện, bản đồ, nhận diện chữ trên ảnh, định vị và bảo mật đều được tận dụng trực tiếp từ hệ thống iOS có sẵn trên máy nên tệp cài đặt rất nhẹ mà vẫn đầy đủ toàn bộ chức năng.
+
+Bạn có thể cài đặt tệp `.ipa` lên iPhone bằng một trong hai cách dưới đây:
+
+### Cách 1: Cài bằng máy tính với Sideloadly (Khuyên dùng, dễ nhất)
+
+1. Tải tệp **`LifeLog-v6.1.0-iOS.ipa`** về máy tính (Windows hoặc macOS).
+2. Tải và cài đặt phần mềm miễn phí [**Sideloadly**](https://sideloadly.io/) trên máy tính *(nếu dùng Windows, hãy cài thêm iTunes/iCloud bản tải trực tiếp từ Apple, không dùng bản Microsoft Store)*.
+3. Cắm iPhone vào máy tính bằng cáp → mở khóa iPhone và bấm **Tin cậy** khi máy hỏi *Tin cậy máy tính này?*.
+4. Mở **Sideloadly**:
+   - Kéo tệp `LifeLog-v6.1.0-iOS.ipa` thả vào ô **IPA**.
+   - Nhập tài khoản **Apple ID** của bạn vào ô **Apple ID**.
+   - Bấm **Start** và nhập mật khẩu Apple ID (kèm mã xác thực 2 bước nếu có) rồi chờ vài chục giây để cài xong lên màn hình chính iPhone.
+5. Trên iPhone, vào **Cài đặt → Cài đặt chung → Quản lý VPN & Thiết bị** → chọn tài khoản Apple ID của bạn → bấm **Tin cậy**.
+6. Nếu iPhone yêu cầu bật **Chế độ nhà phát triển**: vào **Cài đặt → Quyền riêng tư & Bảo mật → Chế độ nhà phát triển**, gạt **Bật** và khởi động lại iPhone.
+
+### Cách 2: Cài trực tiếp bằng AltStore / SideStore / TrollStore
+
+- **Dùng AltStore hoặc SideStore:** Tải tệp `LifeLog-v6.1.0-iOS.ipa` về ứng dụng Tệp trên iPhone → nhấn **Chia sẻ → Mở bằng AltStore / SideStore** để cài đặt và tự làm mới mỗi 7 ngày qua Wi-Fi mà không cần cắm cáp lại.
+- **Dùng TrollStore hoặc chứng chỉ ký riêng:** Tải tệp `.ipa` và mở trực tiếp trong ứng dụng ký bạn đang dùng để cài đặt lâu dài.
+
+> **Lưu ý khi dùng Apple ID miễn phí:** Chứng chỉ miễn phí có thời hạn 7 ngày. Sau 7 ngày, chỉ cần cài lại (hoặc nhấn Làm mới / Refresh trong AltStore/SideStore) bằng **cùng tài khoản Apple ID cũ** — toàn bộ dữ liệu trong LifeLog vẫn còn nguyên.
+
+---
+
+<a id="shortcuts-iphone"></a>
+
+## Thiết lập nhanh tự động ghi thu chi trên iPhone (1 phút)
+
+Vì cơ chế bảo mật của iOS không cho ứng dụng đọc trực tiếp thông báo đẩy của app ngân hàng khác, LifeLog iPhone tích hợp sẵn **Phím tắt (Apple Shortcuts)** để tự ghi sổ cực nhanh:
+
+1. Mở ứng dụng **Phím tắt (Shortcuts)** có sẵn trên iPhone → chọn tab **Tự động hóa (Automation)** → bấm **+** *(Tạo mục tự động hóa)*.
+2. Chọn 1 trong 3 cách kích hoạt tùy nhu cầu:
+   - **Tin nhắn SMS ngân hàng:** chọn **Tin nhắn (Message)** → mục *Tin nhắn chứa* nhập từ khóa như `VND` hoặc tên ngân hàng → chọn **Chạy ngay lập tức (Run Immediately)** → chọn tác vụ **Ghi biến động ngân hàng** của **LifeLog**.
+   - **Email biến động số dư:** chọn **Email** → đặt điều kiện tiêu đề/người gửi từ ngân hàng → gắn tác vụ của **LifeLog**.
+   - **Thanh toán Apple Pay:** chọn **Giao dịch (Transaction)** → chọn thẻ Apple Pay → chọn tác vụ **Ghi giao dịch Apple Pay** của **LifeLog**.
+3. Hoặc ngay trong app LifeLog: vào **Cài đặt → Hướng dẫn Phím tắt iPhone** để xem hướng dẫn chi tiết từng bước và thêm nhanh nút **Quét hóa đơn**.
+
+**Lưu ý nhỏ trên iPhone:**
+- Thông báo đẩy (push notification) từ app ngân hàng không kích hoạt tự động trên iOS; hãy ưu tiên **Email biến động số dư**, **SMS ngân hàng**, **Apple Pay** hoặc chụp/quét hóa đơn chuyển khoản trong app.
+- Với **Tự động hóa giao dịch Apple Pay**, iOS chạy ngầm hoàn toàn ngay khi bạn chạm thanh toán.
+
+---
+
+<a id="faq"></a>
+
+## Câu hỏi thường gặp (FAQ)
+
+**1. Cài bản mới có bị mất dữ liệu cũ không?**
+Không. Cả trên Android (cài đè file `.apk` hoặc cập nhật trực tiếp trong app) và trên iPhone (cài đè bằng cùng một Apple ID), dữ liệu thu chi, ví và hành trình cũ đều được giữ nguyên. Tuy vậy, bạn vẫn nên bật **Đồng bộ tài khoản** hoặc xuất **Tệp sao lưu** trong mục **Cài đặt** để yên tâm tuyệt đối.
+
+**2. Tôi đang dùng Android chuyển sang iPhone (hoặc ngược lại) có giữ được dữ liệu không?**
+Có. Bạn có thể đăng nhập cùng tài khoản đồng bộ trong **Cài đặt**, hoặc xuất tệp sao lưu từ máy cũ và nhập vào máy mới — đầy đủ ví, ngoại tệ, giao dịch, hạn mức và thông tin xe.
+
+**3. Tôi cần đóng góp ý kiến hoặc báo lỗi cài đặt ở đâu?**
+Vui lòng gửi phản hồi tại mục [Issues](https://github.com/BoizVN43/lifelog-updates/issues) và xem hướng dẫn gửi báo cáo tại [CONTRIBUTING.md](CONTRIBUTING.md).
